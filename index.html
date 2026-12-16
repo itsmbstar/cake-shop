@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRUFFLE CAKE HOUSE | Fresh Cakes in Mumbra, Thane</title>
+  <meta name="description" content="TRUFFLE CAKE HOUSE - From Our Oven To Your Heart. Fresh truffle cakes, special cakes, tarts, brownies & jar cakes in Kausa, Mumbra, Thane. Open 24 Hours. Home Delivery & Party Orders." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#E6007E',
+              darkPink: '#B80064',
+              maroon: '#5B1E2D',
+              blush: '#FDECF2',
+              cream: '#FFF9FB'
+            }
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'serif'],
+            body: ['"Poppins"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', sans-serif; background-color: #FDECF2; color: #5B1E2D; }
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-pink selection:text-white">
+
+  <!-- TOP OFFER BAR -->
+  <div class="bg-brand-maroon text-white text-center text-xs sm:text-sm py-2 px-4 font-medium tracking-wide">
+    🎉 <span class="text-pink-200 font-semibold">BUY 1 GET 1 FREE</span> · Open 24 Hours · Party & Wedding Orders Accepted · Call: +91 91525 06250
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-brand-pink/20 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo Badge -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-14 h-14 rounded-full bg-brand-blush border-4 border-brand-pink flex flex-col items-center justify-center shadow-inner relative shrink-0">
+          <span class="text-[10px] leading-none text-brand-pink font-bold tracking-tighter">🍒</span>
+          <span class="font-heading text-[11px] font-bold text-brand-maroon leading-tight tracking-tight">TRUFFLE</span>
+          <span class="text-[7px] font-bold tracking-widest text-brand-pink uppercase">CAKE HOUSE</span>
+        </div>
+        <div class="hidden sm:block">
+          <h1 class="font-heading text-xl font-bold text-brand-maroon tracking-wide leading-none">TRUFFLE CAKE HOUSE</h1>
+          <p class="text-[11px] text-brand-pink font-medium tracking-wider mt-1">From Our Oven To Your Heart</p>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-brand-maroon">
+        <a href="#home" class="hover:text-brand-pink transition">Home</a>
+        <a href="#menu" class="hover:text-brand-pink transition">Menu</a>
+        <a href="#reviews" class="hover:text-brand-pink transition">Reviews</a>
+        <a href="#contact" class="hover:text-brand-pink transition">Contact</a>
+      </nav>
+
+      <!-- CTA & Cart Button -->
+      <div class="flex items-center gap-3">
+        <button onclick="openCart()" class="relative flex items-center gap-2 bg-brand-blush text-brand-maroon border border-brand-pink/30 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold hover:bg-brand-pink hover:text-white transition">
+          <span>🛒 Order</span>
+          <span id="cartCountBadge" class="bg-brand-pink text-white text-[11px] w-5 h-5 rounded-full flex items-center justify-center font-bold">0</span>
+        </button>
+        <a href="https://wa.me/919152506250?text=Hi%20Truffle%20Cake%20House,%20I%20want%20to%20order%20a%20cake." target="_blank" rel="noopener" class="hidden sm:inline-flex bg-brand-pink hover:bg-brand-darkPink text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-md transition">
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-brand-blush via-white to-brand-blush py-12 sm:py-20 border-b border-brand-pink/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 bg-white border border-brand-pink/30 px-3.5 py-1.5 rounded-full shadow-sm mb-5">
+          <span class="text-amber-500 font-bold">★ 4.4</span>
+          <span class="text-xs text-brand-maroon/80 font-medium">(16 Reviews) · Mumbra, Thane</span>
+        </div>
+        <h2 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-maroon leading-tight">
+          Fresh Truffle Cakes, <span class="text-brand-pink">Delivered</span> to Your Door.
+        </h2>
+        <p class="mt-5 text-base sm:text-lg text-brand-maroon/80 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          From our oven to your heart — enjoy rich chocolate truffles, exotic special cakes, brownie bowls & tarts baked fresh in Kausa, Mumbra. Open <strong class="text-brand-pink">24 Hours</strong> for home delivery and party orders.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <a href="#menu" class="inline-flex items-center justify-center bg-brand-pink hover:bg-brand-darkPink text-white font-semibold px-7 py-3.5 rounded-full shadow-lg transition text-base">
+            View Full Menu
+          </a>
+          <button onclick="openCart()" class="inline-flex items-center justify-center bg-white hover:bg-brand-blush text-brand-maroon border-2 border-brand-pink font-semibold px-7 py-3.5 rounded-full transition text-base">
+            🛒 Build Your Order
+          </button>
+        </div>
+        <p class="mt-4 text-xs text-brand-maroon/70">
+          ⚡ Average price: ₹1–200 per person · 📍 Shop No. 02, Sufi Complex, Kausa, Mumbra
+        </p>
+      </div>
+
+      <!-- Visual Emblem Card -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-80 h-80 sm:w-96 sm:h-96 rounded-full bg-gradient-to-br from-brand-pink via-pink-500 to-brand-maroon p-2 shadow-2xl flex items-center justify-center">
+          <div class="w-full h-full rounded-full bg-brand-cream border-8 border-white flex flex-col items-center justify-center text-center p-6 relative overflow-hidden">
+            <div class="text-4xl mb-1">🍒</div>
+            <div class="font-heading text-3xl sm:text-4xl font-bold text-brand-maroon tracking-wider">TRUFFLE</div>
+            <div class="w-24 h-4 bg-brand-pink rounded-b-full my-1"></div>
+            <div class="font-bold text-sm sm:text-base tracking-[0.2em] text-brand-pink uppercase mt-1">CAKE HOUSE</div>
+            <div class="mt-3 text-xs font-medium text-brand-maroon/80 bg-brand-blush px-3 py-1 rounded-full border border-brand-pink/20">
+              "From Our Oven To Your Heart"
+            </div>
+            <div class="mt-4 grid grid-cols-2 gap-2 text-[11px] font-semibold text-brand-maroon w-full">
+              <div class="bg-white p-2 rounded-lg shadow-sm border border-brand-pink/15">🍫 Truffle Specials</div>
+              <div class="bg-white p-2 rounded-lg shadow-sm border border-brand-pink/15">🎂 Custom Cakes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS STRIP -->
+  <section class="bg-brand-maroon text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-5 gap-4 text-center text-xs sm:text-sm font-medium">
+      <div class="flex flex-col items-center gap-1">
+        <span class="text-lg">🕒</span>
+        <span>Open 24 Hours</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <span class="text-lg">🛵</span>
+        <span>Free / Fast Home Delivery</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <span class="text-lg">🎉</span>
+        <span>Party & Wedding Orders</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <span class="text-lg">🎁</span>
+        <span>Buy 1 Get 1 Free</span>
+      </div>
+      <div class="flex flex-col items-center gap-1 col-span-2 md:col-span-1">
+        <span class="text-lg">👩‍🍳</span>
+        <span>Freshly Baked Daily</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL MENU SECTION -->
+  <section id="menu" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-brand-pink font-semibold text-sm uppercase tracking-widest">Our Fresh Menu</span>
+      <h3 class="font-heading text-3xl sm:text-4xl font-bold text-brand-maroon mt-1">Handcrafted Cakes & Desserts</h3>
+      <p class="text-sm text-brand-maroon/70 mt-2">Click "Add" on any item to build your order. Prices are in ₹.</p>
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div class="flex flex-wrap justify-center gap-2 mb-10">
+      <button onclick="filterCategory('all')" class="cat-btn active-cat px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink transition">All Items</button>
+      <button onclick="filterCategory('special')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Special Cakes</button>
+      <button onclick="filterCategory('regular')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Regular Cakes</button>
+      <button onclick="filterCategory('mini')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Mini Cheese Cakes</button>
+      <button onclick="filterCategory('tart')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Tarts & Donuts</button>
+      <button onclick="filterCategory('brownie')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Hot Brownie Bowls</button>
+      <button onclick="filterCategory('jar')" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-brand-pink/40 bg-white text-brand-maroon hover:bg-brand-pink hover:text-white transition">Dessert / Jar Cakes</button>
+    </div>
+
+    <!-- Dynamic Menu Grid -->
+    <div id="menuContainer" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- REVIEWS & TRUST SECTION -->
+  <section id="reviews" class="bg-white py-14 sm:py-20 border-y border-brand-pink/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-brand-pink font-semibold text-sm uppercase tracking-widest">Customer Love</span>
+        <h3 class="font-heading text-3xl sm:text-4xl font-bold text-brand-maroon mt-1">4.4 ★ Rating in Mumbra</h3>
+        <p class="text-sm text-brand-maroon/70 mt-1">Based on 16 Google Reviews</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-brand-blush/60 p-6 rounded-2xl border border-brand-pink/20">
+          <div class="text-amber-500 text-lg mb-2">★★★★★</div>
+          <p class="text-sm text-brand-maroon/90 italic">"Beautiful truffle cake, fresh and delicious. Best cake shop in Mumbra for chocolate lovers!"</p>
+          <p class="text-xs font-semibold text-brand-pink mt-4">— Google Customer</p>
+        </div>
+        <div class="bg-brand-blush/60 p-6 rounded-2xl border border-brand-pink/20">
+          <div class="text-amber-500 text-lg mb-2">★★★★★</div>
+          <p class="text-sm text-brand-maroon/90 italic">"Ordered Dutch Truffle for a family function. Quick home delivery and very reasonable prices."</p>
+          <p class="text-xs font-semibold text-brand-pink mt-4">— Kausa Resident</p>
+        </div>
+        <div class="bg-brand-blush/60 p-6 rounded-2xl border border-brand-pink/20">
+          <div class="text-amber-500 text-lg mb-2">★★★★☆</div>
+          <p class="text-sm text-brand-maroon/90 italic">"Great variety of custom cakes and jar desserts. Open late night too, very helpful."</p>
+          <p class="text-xs font-semibold text-brand-pink mt-4">— Local Party Order</p>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="https://share.google/GVBCTb5L4Am3VJqx2" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-pink hover:underline">
+          ⭐ Read / Add Reviews on Google Maps →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & LOCATION SECTION -->
+  <section id="contact" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-10 items-start">
+      <div>
+        <span class="text-brand-pink font-semibold text-sm uppercase tracking-widest">Visit Us</span>
+        <h3 class="font-heading text-3xl sm:text-4xl font-bold text-brand-maroon mt-1 mb-6">Find Truffle Cake House</h3>
+        
+        <div class="space-y-4 text-sm sm:text-base">
+          <div class="flex items-start gap-3 bg-white p-4 rounded-xl shadow-sm border border-brand-pink/15">
+            <span class="text-xl">📍</span>
+            <div>
+              <p class="font-semibold text-brand-maroon">Address</p>
+              <p class="text-brand-maroon/80">Shop No. 02, Sufi Complex, Almas Colony, near KGN, Tetavli, Kausa, Mumbra, Thane, Maharashtra 400612</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 bg-white p-4 rounded-xl shadow-sm border border-brand-pink/15">
+            <span class="text-xl">📞</span>
+            <div>
+              <p class="font-semibold text-brand-maroon">Phone (24 Hours)</p>
+              <a href="tel:+919152506250" class="text-brand-pink font-bold hover:underline">+91 91525 06250</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 bg-white p-4 rounded-xl shadow-sm border border-brand-pink/15">
+            <span class="text-xl">📸</span>
+            <div>
+              <p class="font-semibold text-brand-maroon">Instagram</p>
+              <a href="https://instagram.com/truffle_cake_house" target="_blank" rel="noopener" class="text-brand-pink font-semibold hover:underline">@truffle_cake_house</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 bg-white p-4 rounded-xl shadow-sm border border-brand-pink/15">
+            <span class="text-xl">🕒</span>
+            <div>
+              <p class="font-semibold text-brand-maroon">Business Hours</p>
+              <p class="text-brand-maroon/80">Open 24 Hours · All days of the week</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map / Quick CTA Card -->
+      <div class="bg-white rounded-2xl shadow-md border border-brand-pink/20 p-6">
+        <h4 class="font-heading text-xl font-bold text-brand-maroon mb-3">Fast Delivery in Mumbra & Kausa</h4>
+        <p class="text-sm text-brand-maroon/80 mb-4">
+          Free home delivery available across Mumbra. For custom photo cakes, wedding cakes, or bulk party orders, send us a message on WhatsApp with your preferred date and flavor.
+        </p>
+        <div class="bg-brand-blush p-4 rounded-xl border border-brand-pink/20 mb-5 text-center">
+          <p class="text-xs uppercase tracking-wider font-bold text-brand-pink">Special Offer</p>
+          <p class="font-heading text-2xl font-bold text-brand-maroon mt-1">Buy 1 Get 1 FREE</p>
+          <p class="text-xs text-brand-maroon/70 mt-1">*Applicable on selected cakes / as per store terms</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="https://www.google.com/maps/search/?api=1&query=TRUFFLE+CAKE+HOUSE+Sufi+Complex+Almas+Colony+Kausa+Mumbra+Thane" target="_blank" rel="noopener" class="flex-1 text-center bg-brand-maroon hover:bg-brand-maroon/90 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Open in Google Maps
+          </a>
+          <a href="tel:+919152506250" class="flex-1 text-center bg-brand-pink hover:bg-brand-darkPink text-white font-semibold py-3 rounded-xl text-sm transition">
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-maroon text-white py-10 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+      <div class="font-heading text-2xl font-bold tracking-wide">TRUFFLE CAKE HOUSE</div>
+      <p class="text-pink-200 text-sm font-medium">"From Our Oven To Your Heart"</p>
+      <p class="text-xs text-white/70 max-w-xl mx-auto">
+        Shop No. 02, Sufi Complex, Almas Colony, near KGN, Tetavli, Kausa, Mumbra, Thane, Maharashtra 400612 · Phone: +91 91525 06250
+      </p>
+      <div class="pt-3 text-[11px] text-white/50">
+        © <span id="year"></span> TRUFFLE CAKE HOUSE. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CART BAR (Mobile) -->
+  <div id="floatingCartBar" class="fixed bottom-4 left-4 right-4 z-30 hidden md:hidden">
+    <button onclick="openCart()" class="w-full bg-brand-pink text-white font-bold py-3.5 px-5 rounded-full shadow-2xl flex items-center justify-between">
+      <span>🛒 View Order (<span id="mobileCartCount">0</span>)</span>
+      <span>₹<span id="mobileCartTotal">0</span> →</span>
+    </button>
+  </div>
+
+  <!-- ORDER DRAWER / MODAL -->
+  <div id="cartModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeCart()"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-lg bg-white shadow-2xl flex flex-col z-10">
+      <!-- Header -->
+      <div class="p-5 bg-brand-maroon text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-heading text-xl font-bold">Your Cake Order</h3>
+          <p class="text-xs text-pink-200">Final step sends order via WhatsApp</p>
+        </div>
+        <button onclick="closeCart()" class="text-white/80 hover:text-white text-2xl leading-none">&times;</button>
+      </div>
+
+      <!-- Scrollable Content -->
+      <div class="flex-1 overflow-y-auto p-5 space-y-6">
+        <!-- Cart Items -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-pink mb-3">1. Selected Items</h4>
+          <div id="cartItemsList" class="space-y-3">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Customer Details Form -->
+        <div class="border-t border-brand-pink/15 pt-5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-pink mb-3">2. Customer & Delivery Details</h4>
+          <div class="space-y-3 text-sm">
+            <div>
+              <label class="block font-medium text-brand-maroon mb-1">Full Name *</label>
+              <input id="custName" type="text" placeholder="e.g. Rahul Sharma" class="w-full border border-brand-pink/30 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50" />
+            </div>
+            <div>
+              <label class="block font-medium text-brand-maroon mb-1">Phone Number *</label>
+              <input id="custPhone" type="tel" placeholder="10-digit mobile number" class="w-full border border-brand-pink/30 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block font-medium text-brand-maroon mb-1">Order Type</label>
+                <select id="orderType" class="w-full border border-brand-pink/30 rounded-xl px-3 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50">
+                  <option value="Home Delivery">Home Delivery</option>
+                  <option value="Store Pickup">Store Pickup</option>
+                </select>
+              </div>
+              <div>
+                <label class="block font-medium text-brand-maroon mb-1">Occasion</label>
+                <select id="custOccasion" class="w-full border border-brand-pink/30 rounded-xl px-3 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50">
+                  <option value="Regular">Regular</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Wedding / Party">Wedding / Party</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block font-medium text-brand-maroon mb-1">Delivery Address / Pickup Note</label>
+              <textarea id="custAddress" rows="2" placeholder="Flat / Building / Area in Mumbra (or write Pickup)" class="w-full border border-brand-pink/30 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50"></textarea>
+            </div>
+            <div>
+              <label class="block font-medium text-brand-maroon mb-1">Message on Cake / Special Note</label>
+              <input id="custNote" type="text" placeholder="e.g. Happy Birthday Ayesha / Less sweet" class="w-full border border-brand-pink/30 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-brand-pink bg-brand-cream/50" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Checkout -->
+      <div class="p-5 bg-brand-blush border-t border-brand-pink/20 space-y-3">
+        <div class="flex items-center justify-between text-base font-bold text-brand-maroon">
+          <span>Estimated Total</span>
+          <span class="text-brand-pink text-xl">₹<span id="cartTotalModal">0</span></span>
+        </div>
+        <p id="orderError" class="text-xs text-red-600 font-medium hidden"></p>
+        <button onclick="sendOrderToWhatsApp()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+          <span>📲</span> Place Order on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // MENU DATA (Exact from TRUFFLE CAKE HOUSE menu card)
+    const MENU_ITEMS = [
+      // SPECIAL CAKES
+      { id: 'sp1', name: 'Pistachio Cake', category: 'special', price: 600, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp1b', name: 'Pistachio Cake', category: 'special', price: 1200, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp2', name: 'Rasmalai Cake', category: 'special', price: 480, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp2b', name: 'Rasmalai Cake', category: 'special', price: 900, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp3', name: 'Gulab Jamun Cake', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp3b', name: 'Gulab Jamun Cake', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp4', name: 'Ferrero Rocher Chocolate Cake', category: 'special', price: 700, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp4b', name: 'Ferrero Rocher Chocolate Cake', category: 'special', price: 1300, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp5', name: 'Royal Falooda Cake', category: 'special', price: 550, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp5b', name: 'Royal Falooda Cake', category: 'special', price: 1000, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp6', name: 'Kulfi Falooda Cake', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp6b', name: 'Kulfi Falooda Cake', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp7', name: 'Kaju Katli Cake', category: 'special', price: 650, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp7b', name: 'Kaju Katli Cake', category: 'special', price: 1100, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp8', name: 'Biscott Cake', category: 'special', price: 600, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp8b', name: 'Biscott Cake', category: 'special', price: 1050, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp9', name: 'Red Velvet Cake', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp9b', name: 'Red Velvet Cake', category: 'special', price: 900, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp10', name: 'Rose Falooda Cake', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp10b', name: 'Rose Falooda Cake', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp11', name: 'Pineapple Fruit Cake', category: 'special', price: 400, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp11b', name: 'Pineapple Fruit Cake', category: 'special', price: 950, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp12', name: 'Truffle Chocolate', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp12b', name: 'Truffle Chocolate', category: 'special', price: 900, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp13', name: 'Dark Chocolate', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp13b', name: 'Dark Chocolate', category: 'special', price: 900, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp14', name: 'Nutella Chocolate', category: 'special', price: 500, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp14b', name: 'Nutella Chocolate', category: 'special', price: 1000, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp15', name: 'Celebration Chocolate', category: 'special', price: 350, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp15b', name: 'Celebration Chocolate', category: 'special', price: 700, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp16', name: 'Hazelnut Chocolate', category: 'special', price: 500, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp16b', name: 'Hazelnut Chocolate', category: 'special', price: 950, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp17', name: 'Dark Fantasy Cake', category: 'special', price: 480, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp17b', name: 'Dark Fantasy Cake', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp18', name: 'Choco Chips Chocolate', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp18b', name: 'Choco Chips Chocolate', category: 'special', price: 850, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp19', name: 'Oreo Chocolate', category: 'special', price: 400, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp19b', name: 'Oreo Chocolate', category: 'special', price: 750, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp20', name: 'Roasted Almond', category: 'special', price: 500, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp20b', name: 'Roasted Almond', category: 'special', price: 1000, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp21', name: 'Kitkat Chocolate', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp21b', name: 'Kitkat Chocolate', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp22', name: 'Triple Chocolate', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp22b', name: 'Triple Chocolate', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+      { id: 'sp23', name: 'Dark Forest', category: 'special', price: 450, unit: 'Half KG', catLabel: 'Special Cake' },
+      { id: 'sp23b', name: 'Dark Forest', category: 'special', price: 800, unit: 'One KG', catLabel: 'Special Cake' },
+
+      // REGULAR CAKES
+      { id: 'rg1', name: 'Mush Chocolate Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg1b', name: 'Mush Chocolate Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg2', name: 'Zebra Chocolate Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg2b', name: 'Zebra Chocolate Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg3', name: 'Chocolate Stick Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg3b', name: 'Chocolate Stick Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg4', name: 'Sweet Chocolate Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg4b', name: 'Sweet Chocolate Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg5', name: 'Crunchy Chocolate Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg5b', name: 'Crunchy Chocolate Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg6', name: 'Daylight Chocolate Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg6b', name: 'Daylight Chocolate Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg7', name: 'Black Forest Cake', category: 'regular', price: 300, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg7b', name: 'Black Forest Cake', category: 'regular', price: 600, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg8', name: 'White Forest Cake', category: 'regular', price: 280, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg8b', name: 'White Forest Cake', category: 'regular', price: 550, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg9', name: 'Pineapple Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg9b', name: 'Pineapple Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg10', name: 'Blueberry Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg10b', name: 'Blueberry Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg11', name: 'Mango Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg11b', name: 'Mango Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg12', name: 'Strawberry Cake', category: 'regular', price: 300, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg12b', name: 'Strawberry Cake', category: 'regular', price: 600, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg13', name: 'Red Rose Cake', category: 'regular', price: 300, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg13b', name: 'Red Rose Cake', category: 'regular', price: 600, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg14', name: 'Butterscotch Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg14b', name: 'Butterscotch Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg15', name: 'Black Current Cake', category: 'regular', price: 250, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg15b', name: 'Black Current Cake', category: 'regular', price: 500, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg16', name: 'Mix Fruit Cake', category: 'regular', price: 300, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg16b', name: 'Mix Fruit Cake', category: 'regular', price: 600, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg17', name: 'Flex Chocolate', category: 'regular', price: 400, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg17b', name: 'Flex Chocolate', category: 'regular', price: 750, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg18', name: 'Chocolate Heavenly Cake', category: 'regular', price: 450, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg18b', name: 'Chocolate Heavenly Cake', category: 'regular', price: 800, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg19', name: 'Current Chocolate Cake', category: 'regular', price: 450, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg19b', name: 'Current Chocolate Cake', category: 'regular', price: 800, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg20', name: 'Rich Daylight', category: 'regular', price: 450, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg20b', name: 'Rich Daylight', category: 'regular', price: 800, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg21', name: 'Raspberry Cake', category: 'regular', price: 400, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg21b', name: 'Raspberry Cake', category: 'regular', price: 700, unit: 'One KG', catLabel: 'Regular Cake' },
+      { id: 'rg22', name: 'Kulfi Falooda Cake', category: 'regular', price: 400, unit: 'Half KG', catLabel: 'Regular Cake' },
+      { id: 'rg22b', name: 'Kulfi Falooda Cake', category: 'regular', price: 750, unit: 'One KG', catLabel: 'Regular Cake' },
+
+      // MINI CHEESE CAKE
+      { id: 'mn1', name: 'Mini Cheese Cake - Biscoff', category: 'mini', price: 180, unit: 'Piece', catLabel: 'Mini Cheese Cake' },
+      { id: 'mn2', name: 'Mini Cheese Cake - Nutella', category: 'mini', price: 150, unit: 'Piece', catLabel: 'Mini Cheese Cake' },
+      { id: 'mn3', name: 'Mini Cheese Cake - Blueberry', category: 'mini', price: 150, unit: 'Piece', catLabel: 'Mini Cheese Cake' },
+
+      // TART
+      { id: 'tr1', name: 'Tart - Brownie Dark Chocolate', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr2', name: 'Tart - Lava Nutella', category: 'tart', price: 60, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr3', name: 'Donuts', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr4', name: 'Nutella Roll Pineapple', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr5', name: 'Tart - Black Forest', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr6', name: 'Tart - Dark Forest', category: 'tart', price: 60, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr7', name: 'Tart - Choco Chips', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr8', name: 'Tart - Butterscotch', category: 'tart', price: 50, unit: 'Piece', catLabel: 'Tart' },
+      { id: 'tr9', name: 'Tart - Rasmalai', category: 'tart', price: 70, unit: 'Piece', catLabel: 'Tart' },
+
+      // HOT BROWNIE BOWL CAKE
+      { id: 'br1', name: 'Hot Brownie Bowl - Nutella', category: 'brownie', price: 300, unit: 'Bowl', catLabel: 'Hot Brownie Bowl' },
+      { id: 'br2', name: 'Hot Brownie Bowl - Brownies', category: 'brownie', price: 200, unit: 'Bowl', catLabel: 'Hot Brownie Bowl' },
+      { id: 'br3', name: 'Hot Brownie Bowl - Kitkat', category: 'brownie', price: 250, unit: 'Bowl', catLabel: 'Hot Brownie Bowl' },
+      { id: 'br4', name: 'Hot Brownie Bowl - Pistachio', category: 'brownie', price: 350, unit: 'Bowl', catLabel: 'Hot Brownie Bowl' },
+      { id: 'br5', name: 'Hot Brownie Bowl - Rasmalai', category: 'brownie', price: 300, unit: 'Bowl', catLabel: 'Hot Brownie Bowl' },
+
+      // DESSERT / JAR CAKE
+      { id: 'jr1', name: 'Jar Cake - Strawberry', category: 'jar', price: 120, unit: 'Jar', catLabel: 'Dessert / Jar Cake' },
+      { id: 'jr2', name: 'Jar Cake - Red Velvet', category: 'jar', price: 140, unit: 'Jar', catLabel: 'Dessert / Jar Cake' },
+      { id: 'jr3', name: 'Jar Cake - Classic Chocolate', category: 'jar', price: 100, unit: 'Jar', catLabel: 'Dessert / Jar Cake' },
+      { id: 'jr4', name: 'Jar Cake - Kitkat', category: 'jar', price: 120, unit: 'Jar', catLabel: 'Dessert / Jar Cake' },
+      { id: 'jr5', name: 'Jar Cake - Dark Chocolate', category: 'jar', price: 130, unit: 'Jar', catLabel: 'Dessert / Jar Cake' },
+      { id: 'jr6', name: 'Jar Cake - Nutella', category: 'jar', price: 140, unit: 'Jar', catLabel: 'Dessert / Jar Cake' }
+    ];
+
+    let cart = [];
+    let currentFilter = 'all';
+
+    // Render Menu
+    function renderMenu() {
+      const container = document.getElementById('menuContainer');
+      const items = currentFilter === 'all' ? MENU_ITEMS : MENU_ITEMS.filter(i => i.category === currentFilter);
+
+      container.innerHTML = items.map(item => `
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-pink/15 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-brand-pink bg-brand-blush px-2.5 py-0.5 rounded-full">${item.catLabel}</span>
+              <span class="text-xs font-medium text-brand-maroon/60">${item.unit}</span>
+            </div>
+            <h4 class="font-heading text-lg font-bold text-brand-maroon mt-2">${item.name}</h4>
+          </div>
+          <div class="mt-4 pt-3 border-t border-brand-pink/10 flex items-center justify-between">
+            <span class="text-lg font-bold text-brand-maroon">₹${item.price}</span>
+            <button onclick="addToCart('${item.id}')" class="bg-brand-pink hover:bg-brand-darkPink text-white text-xs font-semibold px-4 py-2 rounded-full transition">
+              + Add
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCategory(cat) {
+      currentFilter = cat;
+      renderMenu();
+    }
+
+    // Add to Cart
+    function addToCart(id) {
+      const item = MENU_ITEMS.find(i => i.id === id);
+      if (!item) return;
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...item, qty: 1 });
+      }
+      updateCartUI();
+      // Optional tiny visual feedback: open cart only on desktop if desired, or just update badge
+    }
+
+    function changeQty(id, delta) {
+      const idx = cart.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      updateCartUI();
+    }
+
+    function getCartTotal() {
+      return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    }
+
+    function getCartCount() {
+      return cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function updateCartUI() {
+      const count = getCartCount();
+      const total = getCartTotal();
+
+      document.getElementById('cartCountBadge').textContent = count;
+      document.getElementById('mobileCartCount').textContent = count;
+      document.getElementById('mobileCartTotal').textContent = total;
+      document.getElementById('cartTotalModal').textContent = total;
+
+      const floatingBar = document.getElementById('floatingCartBar');
+      if (count > 0) {
+        floatingBar.classList.remove('hidden');
+      } else {
+        floatingBar.classList.add('hidden');
+      }
+
+      const list = document.getElementById('cartItemsList');
+      if (cart.length === 0) {
+        list.innerHTML = `<p class="text-sm text-brand-maroon/60 bg-brand-cream p-4 rounded-xl text-center">Your order is empty. Add cakes from the menu!</p>`;
+      } else {
+        list.innerHTML = cart.map(item => `
+          <div class="flex items-center justify-between bg-brand-cream/70 p-3 rounded-xl border border-brand-pink/15 text-sm">
+            <div>
+              <p class="font-semibold text-brand-maroon">${item.name}</p>
+              <p class="text-xs text-brand-maroon/70">${item.unit} · ₹${item.price}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded-full bg-white border border-brand-pink/30 text-brand-maroon font-bold">-</button>
+              <span class="font-bold w-4 text-center">${item.qty}</span>
+              <button onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded-full bg-brand-pink text-white font-bold">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function openCart() {
+      document.getElementById('cartModal').classList.remove('hidden');
+      updateCartUI();
+    }
+
+    function closeCart() {
+      document.getElementById('cartModal').classList.add('hidden');
+    }
+
+    // Send Order to WhatsApp
+    function sendOrderToWhatsApp() {
+      const errorEl = document.getElementById('orderError');
+      errorEl.classList.add('hidden');
+
+      if (cart.length === 0) {
+        errorEl.textContent = 'Please add at least one item to your order.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const orderType = document.getElementById('orderType').value;
+      const occasion = document.getElementById('custOccasion').value;
+      const address = document.getElementById('custAddress').value.trim();
+      const note = document.getElementById('custNote').value.trim();
+
+      if (!name || !phone) {
+        errorEl.textContent = 'Please enter your Name and Phone Number.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      const total = getCartTotal();
+      let msg = `*🍰 NEW ORDER - TRUFFLE CAKE HOUSE*\n`;
+      msg += `--------------------------------\n`;
+      msg += `👤 *Name:* ${name}\n`;
+      msg += `📞 *Phone:* ${phone}\n`;
+      msg += `🛵 *Order Type:* ${orderType}\n`;
+      msg += `🎉 *Occasion:* ${occasion}\n`;
+      if (address) msg += `📍 *Address/Pickup:* ${address}\n`;
+      if (note) msg += `📝 *Cake Message/Note:* ${note}\n`;
+      msg += `--------------------------------\n`;
+      msg += `*ITEMS:*\n`;
+      cart.forEach((item, index) => {
+        msg += `${index + 1}. ${item.name} (${item.unit}) x ${item.qty} = ₹${item.price * item.qty}\n`;
+      });
+      msg += `--------------------------------\n`;
+      msg += `💰 *Estimated Total:* ₹${total}\n`;
+      msg += `\n_Please confirm my order. Thank you!_`;
+
+      const encoded = encodeURIComponent(msg);
+      const waUrl = `https://wa.me/919152506250?text=${encoded}`;
+      window.open(waUrl, '_blank');
+    }
+
+    // Init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderMenu();
+    updateCartUI();
+  </script>
+</body>
+</html>
